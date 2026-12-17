@@ -1,4 +1,4 @@
-# VPN老师 | 12月3日19.5M/S|免费Singbox节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点订阅节点分享  更新时间 2026-12-03 10:24:13
+# VPN老师 | 12月17日21.1M/S|免费Singbox节点/V2ray节点/Clash节点/SSR节点/Shadowrocket节点订阅节点分享  更新时间 2026-12-17 10:06:43
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://vpnlaoshi.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://vpnlaoshi.github.io/uploads/2026/12/0-20261203.yaml
-- https://vpnlaoshi.github.io/uploads/2026/12/1-20261203.yaml
-- https://vpnlaoshi.github.io/uploads/2026/12/2-20261203.yaml
-- https://vpnlaoshi.github.io/uploads/2026/12/3-20261203.yaml
-- https://vpnlaoshi.github.io/uploads/2026/12/4-20261203.yaml
+- https://vpnlaoshi.github.io/uploads/2026/12/0-20261217.yaml
+- https://vpnlaoshi.github.io/uploads/2026/12/1-20261217.yaml
+- https://vpnlaoshi.github.io/uploads/2026/12/2-20261217.yaml
+- https://vpnlaoshi.github.io/uploads/2026/12/3-20261217.yaml
+- https://vpnlaoshi.github.io/uploads/2026/12/4-20261217.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://vpnlaoshi.github.io/uploads/2026/12/0-20261203.txt
-- https://vpnlaoshi.github.io/uploads/2026/12/1-20261203.txt
-- https://vpnlaoshi.github.io/uploads/2026/12/2-20261203.txt
-- https://vpnlaoshi.github.io/uploads/2026/12/3-20261203.txt
-- https://vpnlaoshi.github.io/uploads/2026/12/4-20261203.txt
+- https://vpnlaoshi.github.io/uploads/2026/12/0-20261217.txt
+- https://vpnlaoshi.github.io/uploads/2026/12/1-20261217.txt
+- https://vpnlaoshi.github.io/uploads/2026/12/2-20261217.txt
+- https://vpnlaoshi.github.io/uploads/2026/12/3-20261217.txt
+- https://vpnlaoshi.github.io/uploads/2026/12/4-20261217.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://vpnlaoshi.github.io/uploads/2026/12/20261203.json
+- https://vpnlaoshi.github.io/uploads/2026/12/20261217.json
 
 ## 更多Clash节点订阅 ：
 
